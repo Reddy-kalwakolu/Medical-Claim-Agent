@@ -1,0 +1,27 @@
+Document 2: Electronic Medical Record (EMR)
+OrthoCarolina Clinic
+Progress Note
+
+PATIENT: Brenda Clark
+DOB: 06/30/1960
+MRN: BC-774901
+DATE OF VISIT: August 14, 2025
+PROVIDER: Kevin Lee, M.D.
+
+SUBJECTIVE:
+Brenda Clark is a 65-year-old female with severe left knee pain. She reports completing a course of PT which did not help. She is hesitant about further injections.
+
+HISTORY OF TREATMENT / ASSESSMENT:
+Patient has K-L Grade 4 osteoarthritis of the left knee. She has completed a 3-month course of physical therapy from May 1, 2025, to August 1, 2025. She received one corticosteroid injection on May 5, 2025, which she reported caused a significant pain flare for several days. Consequently, she has refused to undergo a second injection, citing the negative experience. While she has not met the literal policy requirement of two injections, she has completed the time-based therapy and failed one injection, and in my opinion, has exhausted conservative care.
+
+PLAN:
+
+Recommend Left TKA.
+
+Patient understands we will need to submit for authorization, which may be complex due to the injection history. She wishes to proceed.
+
+Submit pre-auth to Southeastern Health Partners.
+
+Electronically Signed,
+Kevin Lee, M.D.
+Orthopedic Surgery

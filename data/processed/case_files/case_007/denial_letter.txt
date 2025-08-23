@@ -1,0 +1,33 @@
+Document 3: Denial of Benefits Letter
+Pacific Blue Health
+500 Beacon St.
+Los Angeles, CA 90017
+
+Date: August 5, 2025
+
+Member: Linda Wilson
+Member ID: PBH564738291
+Claim Number: PBH-DEN-25-4491
+
+RE: Denial of Benefits for Pre-Authorization
+
+Dear Linda Wilson,
+
+Pacific Blue Health has denied the pre-authorization request for a Left Total Knee Arthroplasty (CPT Code 27447) submitted by Dr. Mark Johnson.
+
+Reason for Denial: Failure to Meet Medical Necessity Criteria
+
+Justification for Decision:
+This decision was made after a careful review of your medical records. Your health plan's policy (Pacific Blue Health - Gold PPO, Section 12.1) requires radiographic evidence of advanced degenerative joint disease, defined as Kellgren-Lawrence Grade 3 or higher. The submitted X-ray report indicates a finding of Kellgren-Lawrence Grade 2, which does not meet the plan's threshold for surgical intervention.
+
+Your Right to Appeal:
+You or your provider have the right to appeal this decision within 180 days. An appeal can be submitted with a letter from your provider explaining why they believe the surgery is necessary despite the radiographic findings. Please send all appeal-related correspondence to:
+
+Pacific Blue Health
+Appeals Department
+P.O. Box 9000
+Los Angeles, CA 90050
+
+Sincerely,
+Clinical Review Department
+Pacific Blue Health

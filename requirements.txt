@@ -1,0 +1,8 @@
+langgraph
+langchain
+langchain-community
+ollama
+faiss-cpu
+sentence-transformers
+pdfplumber
+notebook

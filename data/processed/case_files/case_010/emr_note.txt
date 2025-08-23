@@ -1,0 +1,27 @@
+Document 2: Electronic Medical Record (EMR)
+Great Lakes Orthopedics
+Progress Note
+
+PATIENT: Steven Knight
+DOB: 01/22/1956
+MRN: SK-448161
+DATE OF VISIT: July 28, 2025
+PROVIDER: Angela Desai, M.D.
+
+SUBJECTIVE:
+Steven Knight is a 69-year-old male with end-stage right knee arthritis. He reports he is in constant pain and wants to proceed with a knee replacement.
+
+HISTORY OF TREATMENT / ASSESSMENT:
+Patient has K-L Grade 4 osteoarthritis. He has been compliant with some aspects of conservative care. He completed a 4-month course of physical therapy from March 15, 2025, to July 15, 2025, with no lasting improvement. However, when a corticosteroid injection was recommended as the next step, the patient refused, stating a fear of needles. I explained this was a required component of the conservative trial for his insurance plan, but he was adamant about not wanting any injections and wished to proceed directly to a surgical request.
+
+PLAN:
+
+Per patient's request, we will submit for pre-authorization for a Right TKA.
+
+Patient has been counseled that the request will likely be denied due to his refusal to complete all components of the required conservative management trial.
+
+Patient verbalizes understanding but wishes to submit the request regardless.
+
+Electronically Signed,
+Angela Desai, M.D.
+Orthopedic Surgery

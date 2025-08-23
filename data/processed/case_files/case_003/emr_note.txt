@@ -1,0 +1,33 @@
+Document 2: Electronic Medical Record (EMR)
+Metroplex Joint Specialists
+Progress Note
+
+PATIENT: David Chen
+DOB: 11/02/1958
+MRN: DC-990457
+DATE OF VISIT: July 22, 2025
+PROVIDER: Anika Sharma, M.D.
+
+SUBJECTIVE:
+Mr. Chen is a 66-year-old male presenting for follow-up on his right knee osteoarthritis. He describes his pain as a "constant, grinding 8/10" that worsens with any weight-bearing activity. He can no longer participate in his hobbies of bowling or playing with his grandchildren. He reports significant frustration with his failed conservative treatments.
+
+OBJECTIVE:
+Physical Exam: Patient has an antalgic gait. There is a small effusion and palpable crepitus in the right knee. ROM is 0-90 degrees with pain at the end range of flexion.
+Imaging: X-rays dated 07/01/2025 show tricompartmental end-stage osteoarthritis, K-L Grade 4.
+
+HISTORY OF TREATMENT / ASSESSMENT:
+The patient has end-stage osteoarthritis of the right knee. He has been fully compliant with non-operative care, which has unfortunately been unsuccessful. A review of his treatment history confirms a comprehensive 5-month course of conservative management from February 15, 2025, to July 15, 2025. This included a full regimen of physical therapy at our affiliated clinic and a series of three corticosteroid injections (on 02/20/2025, 04/15/2025, and 06/10/2025), which ultimately failed to provide lasting relief.
+
+PLAN:
+
+Recommendation for Right Total Knee Arthroplasty (TKA).
+
+Risks and benefits were discussed with Mr. Chen and his wife. He is motivated to proceed with surgery.
+
+Our office will request pre-authorization from Pinnacle Assurance for the TKA.
+
+Patient to schedule pre-op appointment upon approval.
+
+Electronically Signed,
+Anika Sharma, M.D.
+Orthopedic Surgery

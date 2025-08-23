@@ -1,0 +1,22 @@
+Document 1: Summary Plan Description (SPD) Excerpt
+Apex Health Solutions - Silver Choice HMO
+Effective Date: January 1, 2025
+Policy Document ID: AHS-SCHMO-2025.v1
+
+Section 14: Prior Authorization for Orthopedic Surgery
+
+14.3 Definition of Medical Necessity for Total Knee Arthroplasty (TKA)
+
+To be considered Medically Necessary, a Total Knee Arthroplasty must meet all of the following criteria as documented in the member's clinical records:
+
+Radiographic Evidence: Clear X-ray evidence of advanced-stage osteoarthritis (Kellgren-Lawrence Grade 3 or higher) with significant joint space narrowing.
+
+Pain and Functional Limitation: Documented history of moderate to severe knee pain that is refractory to other treatments and significantly limits the member's ability to perform activities of daily living (e.g., walking, standing, climbing stairs).
+
+Failure of Conservative Management: The member must have attempted and failed a structured program of non-operative conservative management for a period of at least twelve (12) weeks. This program must include both of the following:
+
+A formal course of physical therapy.
+
+At least one therapeutic intra-articular corticosteroid injection (unless medically contraindicated).
+
+Failure to document all criteria will result in the denial of the pre-authorization request.

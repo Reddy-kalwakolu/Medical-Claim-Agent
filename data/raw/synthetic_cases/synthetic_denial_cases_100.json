@@ -1,0 +1,2082 @@
+[
+  {
+    "case_id": "CASE-001",
+    "patient": {
+      "name": "James Anderson",
+      "policy_id": "DS-16811693"
+    },
+    "provider": {
+      "name": "City Medical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "CITY-2025-0101",
+      "date_of_service": "2025-06-29",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 4396.91,
+      "paid_amount": 3517.53,
+      "underpayment_amount": 603.09
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: City Medical Center\nPatient: James Anderson (Policy ID: DS-16811693)\nClaim ID: CITY-2025-0101\n\nSubject: Appeal for Underpayment of Claim CITY-2025-0101\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-06-29. The claim was allowed at $4396.91, but our contracted rate is $5000.00, resulting in a $603.09 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-002",
+    "patient": {
+      "name": "Jennifer Thomas",
+      "policy_id": "YK-98889416"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "COMMUNITY-2025-0102",
+      "date_of_service": "2025-06-19",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: Jennifer Thomas (Policy ID: YK-98889416)\nClaim ID: COMMUNITY-2025-0102\n\nSubject: Appeal for Denial of Claim COMMUNITY-2025-0102 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-003",
+    "patient": {
+      "name": "Patricia Wilson",
+      "policy_id": "DS-25389481"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "APEX-2025-0103",
+      "date_of_service": "2025-07-06",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1395.77,
+      "paid_amount": 1116.62,
+      "underpayment_amount": 104.23
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Patricia Wilson (Policy ID: DS-25389481)\nClaim ID: APEX-2025-0103\n\nSubject: Appeal for Underpayment of Claim APEX-2025-0103\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-07-06. The claim was allowed at $1395.77, but our contracted rate is $1500.00, resulting in a $104.23 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-004",
+    "patient": {
+      "name": "David Martinez",
+      "policy_id": "BF-26488339"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "UNIVERSITY-2025-0104",
+      "date_of_service": "2025-07-28",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2187.95,
+      "paid_amount": 1750.36,
+      "underpayment_amount": 312.05
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: David Martinez (Policy ID: BF-26488339)\nClaim ID: UNIVERSITY-2025-0104\n\nSubject: Appeal for Underpayment of Claim UNIVERSITY-2025-0104\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-07-28. The claim was allowed at $2187.95, but our contracted rate is $2500.00, resulting in a $312.05 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-005",
+    "patient": {
+      "name": "James Davis",
+      "policy_id": "XJ-28827989"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "ORTHO-2025-0105",
+      "date_of_service": "2025-07-07",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 218.06,
+      "paid_amount": 174.45,
+      "underpayment_amount": 31.94
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: James Davis (Policy ID: XJ-28827989)\nClaim ID: ORTHO-2025-0105\n\nSubject: Appeal for Underpayment of Claim ORTHO-2025-0105\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-07. The claim was allowed at $218.06, but our contracted rate is $250.00, resulting in a $31.94 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-006",
+    "patient": {
+      "name": "John Rodriguez",
+      "policy_id": "GV-96109915"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "UNIVERSITY-2025-0106",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "63030",
+      "billed_amount": 2500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 63030.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: John Rodriguez (Policy ID: GV-96109915)\nClaim ID: UNIVERSITY-2025-0106\n\nSubject: Appeal for Denial of Claim UNIVERSITY-2025-0106 - Administrative Error\n\nThis is an appeal for the denial of CPT 63030 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-06-21, reference #P415175. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-007",
+    "patient": {
+      "name": "Charles Martinez",
+      "policy_id": "CR-73418519"
+    },
+    "provider": {
+      "name": "Metro Health Clinic"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "METRO-2025-0107",
+      "date_of_service": "2025-07-25",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1284.97,
+      "paid_amount": 1027.98,
+      "underpayment_amount": 215.03
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Metro Health Clinic\nPatient: Charles Martinez (Policy ID: CR-73418519)\nClaim ID: METRO-2025-0107\n\nSubject: Appeal for Underpayment of Claim METRO-2025-0107\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-07-25. The claim was allowed at $1284.97, but our contracted rate is $1500.00, resulting in a $215.03 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-008",
+    "patient": {
+      "name": "Jennifer Garcia",
+      "policy_id": "FU-93116960"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "ORTHO-2025-0108",
+      "date_of_service": "2025-06-18",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2185.08,
+      "paid_amount": 1748.06,
+      "underpayment_amount": 314.92
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: Jennifer Garcia (Policy ID: FU-93116960)\nClaim ID: ORTHO-2025-0108\n\nSubject: Appeal for Underpayment of Claim ORTHO-2025-0108\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-18. The claim was allowed at $2185.08, but our contracted rate is $2500.00, resulting in a $314.92 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-009",
+    "patient": {
+      "name": "Richard Moore",
+      "policy_id": "AH-73891823"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GENERAL-2025-0109",
+      "date_of_service": "2025-05-19",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1419.86,
+      "paid_amount": 1135.89,
+      "underpayment_amount": 80.14
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Richard Moore (Policy ID: AH-73891823)\nClaim ID: GENERAL-2025-0109\n\nSubject: Appeal for Underpayment of Claim GENERAL-2025-0109\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-05-19. The claim was allowed at $1419.86, but our contracted rate is $1500.00, resulting in a $80.14 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-010",
+    "patient": {
+      "name": "Linda Miller",
+      "policy_id": "DS-81134268"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "REGIONAL-2025-0110",
+      "date_of_service": "2025-07-06",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 4013.91,
+      "paid_amount": 3211.13,
+      "underpayment_amount": 986.09
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Linda Miller (Policy ID: DS-81134268)\nClaim ID: REGIONAL-2025-0110\n\nSubject: Appeal for Underpayment of Claim REGIONAL-2025-0110\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-07-06. The claim was allowed at $4013.91, but our contracted rate is $5000.00, resulting in a $986.09 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-011",
+    "patient": {
+      "name": "Linda Wilson",
+      "policy_id": "DS-25447192"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "COMMUNITY-2025-0111",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: Linda Wilson (Policy ID: DS-25447192)\nClaim ID: COMMUNITY-2025-0111\n\nSubject: Appeal for Denial of Claim COMMUNITY-2025-0111 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-012",
+    "patient": {
+      "name": "Robert Davis",
+      "policy_id": "ET-72647758"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "REGIONAL-2025-0112",
+      "date_of_service": "2025-07-06",
+      "cpt_code": "43239",
+      "billed_amount": 1200.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 43239.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Robert Davis (Policy ID: ET-72647758)\nClaim ID: REGIONAL-2025-0112\n\nSubject: Appeal for Denial of Claim REGIONAL-2025-0112 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 43239 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-013",
+    "patient": {
+      "name": "Jessica Moore",
+      "policy_id": "ET-11881735"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "ORTHO-2025-0113",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1133.5,
+      "paid_amount": 906.8,
+      "underpayment_amount": 366.5
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: Jessica Moore (Policy ID: ET-11881735)\nClaim ID: ORTHO-2025-0113\n\nSubject: Appeal for Underpayment of Claim ORTHO-2025-0113\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-06-25. The claim was allowed at $1133.50, but our contracted rate is $1500.00, resulting in a $366.50 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-014",
+    "patient": {
+      "name": "Jennifer Smith",
+      "policy_id": "YK-78726521"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "UNIVERSITY-2025-0114",
+      "date_of_service": "2025-06-08",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 218.72,
+      "paid_amount": 174.98,
+      "underpayment_amount": 31.28
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: Jennifer Smith (Policy ID: YK-78726521)\nClaim ID: UNIVERSITY-2025-0114\n\nSubject: Appeal for Underpayment of Claim UNIVERSITY-2025-0114\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-06-08. The claim was allowed at $218.72, but our contracted rate is $250.00, resulting in a $31.28 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-015",
+    "patient": {
+      "name": "David Anderson",
+      "policy_id": "GV-96695279"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "COMMUNITY-2025-0115",
+      "date_of_service": "2025-06-05",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: David Anderson (Policy ID: GV-96695279)\nClaim ID: COMMUNITY-2025-0115\n\nSubject: Appeal for Denial of Claim COMMUNITY-2025-0115 - Administrative Error\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-06-02, reference #P474246. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-016",
+    "patient": {
+      "name": "Elizabeth Johnson",
+      "policy_id": "BF-28434789"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GENERAL-2025-0116",
+      "date_of_service": "2025-05-24",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2043.25,
+      "paid_amount": 1634.6,
+      "underpayment_amount": 456.75
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Elizabeth Johnson (Policy ID: BF-28434789)\nClaim ID: GENERAL-2025-0116\n\nSubject: Appeal for Underpayment of Claim GENERAL-2025-0116\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-05-24. The claim was allowed at $2043.25, but our contracted rate is $2500.00, resulting in a $456.75 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-017",
+    "patient": {
+      "name": "Patricia Miller",
+      "policy_id": "BF-35323533"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "APEX-2025-0117",
+      "date_of_service": "2025-05-27",
+      "cpt_code": "20610",
+      "billed_amount": 250.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 20610.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Patricia Miller (Policy ID: BF-35323533)\nClaim ID: APEX-2025-0117\n\nSubject: Appeal for Denial of Claim APEX-2025-0117 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 20610 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-018",
+    "patient": {
+      "name": "Richard Davis",
+      "policy_id": "AH-73453738"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "REGIONAL-2025-0118",
+      "date_of_service": "2025-08-05",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1282.72,
+      "paid_amount": 1026.18,
+      "underpayment_amount": 217.28
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Richard Davis (Policy ID: AH-73453738)\nClaim ID: REGIONAL-2025-0118\n\nSubject: Appeal for Underpayment of Claim REGIONAL-2025-0118\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-08-05. The claim was allowed at $1282.72, but our contracted rate is $1500.00, resulting in a $217.28 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-019",
+    "patient": {
+      "name": "James Rodriguez",
+      "policy_id": "ET-92984920"
+    },
+    "provider": {
+      "name": "Pinnacle Health"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "PINNACLE-2025-0119",
+      "date_of_service": "2025-06-21",
+      "cpt_code": "63030",
+      "billed_amount": 2500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 63030.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Pinnacle Health\nPatient: James Rodriguez (Policy ID: ET-92984920)\nClaim ID: PINNACLE-2025-0119\n\nSubject: Appeal for Denial of Claim PINNACLE-2025-0119 - Administrative Error\n\nThis is an appeal for the denial of CPT 63030 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-06-19, reference #P463866. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-020",
+    "patient": {
+      "name": "Robert Taylor",
+      "policy_id": "CR-41716335"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "REGIONAL-2025-0120",
+      "date_of_service": "2025-06-23",
+      "cpt_code": "27447",
+      "billed_amount": 5000.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 27447.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Robert Taylor (Policy ID: CR-41716335)\nClaim ID: REGIONAL-2025-0120\n\nSubject: Appeal for Denial of Claim REGIONAL-2025-0120 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 27447 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-021",
+    "patient": {
+      "name": "Jessica Williams",
+      "policy_id": "AH-57352382"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "GENERAL-2025-0121",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "43239",
+      "billed_amount": 1200.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 43239.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Jessica Williams (Policy ID: AH-57352382)\nClaim ID: GENERAL-2025-0121\n\nSubject: Appeal for Denial of Claim GENERAL-2025-0121 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 43239 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-022",
+    "patient": {
+      "name": "Charles Martinez",
+      "policy_id": "FU-47805161"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "COMMUNITY-2025-0122",
+      "date_of_service": "2025-06-29",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: Charles Martinez (Policy ID: FU-47805161)\nClaim ID: COMMUNITY-2025-0122\n\nSubject: Appeal for Denial of Claim COMMUNITY-2025-0122 - Administrative Error\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-06-24, reference #P881358. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-023",
+    "patient": {
+      "name": "Elizabeth Garcia",
+      "policy_id": "YK-99187376"
+    },
+    "provider": {
+      "name": "Metro Health Clinic"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "METRO-2025-0123",
+      "date_of_service": "2025-07-28",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 208.51,
+      "paid_amount": 166.81,
+      "underpayment_amount": 41.49
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Metro Health Clinic\nPatient: Elizabeth Garcia (Policy ID: YK-99187376)\nClaim ID: METRO-2025-0123\n\nSubject: Appeal for Underpayment of Claim METRO-2025-0123\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-28. The claim was allowed at $208.51, but our contracted rate is $250.00, resulting in a $41.49 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-024",
+    "patient": {
+      "name": "Linda Thomas",
+      "policy_id": "BF-97427848"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "APEX-2025-0124",
+      "date_of_service": "2025-07-26",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 213.62,
+      "paid_amount": 170.9,
+      "underpayment_amount": 36.38
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Linda Thomas (Policy ID: BF-97427848)\nClaim ID: APEX-2025-0124\n\nSubject: Appeal for Underpayment of Claim APEX-2025-0124\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-26. The claim was allowed at $213.62, but our contracted rate is $250.00, resulting in a $36.38 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-025",
+    "patient": {
+      "name": "Mary Miller",
+      "policy_id": "AH-18931124"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "ORTHO-2025-0125",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1184.85,
+      "paid_amount": 947.88,
+      "underpayment_amount": 315.15
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: Mary Miller (Policy ID: AH-18931124)\nClaim ID: ORTHO-2025-0125\n\nSubject: Appeal for Underpayment of Claim ORTHO-2025-0125\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-06-25. The claim was allowed at $1184.85, but our contracted rate is $1500.00, resulting in a $315.15 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-026",
+    "patient": {
+      "name": "Richard Moore",
+      "policy_id": "DS-88896082"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "APEX-2025-0126",
+      "date_of_service": "2025-05-24",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1341.69,
+      "paid_amount": 1073.35,
+      "underpayment_amount": 158.31
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Richard Moore (Policy ID: DS-88896082)\nClaim ID: APEX-2025-0126\n\nSubject: Appeal for Underpayment of Claim APEX-2025-0126\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-05-24. The claim was allowed at $1341.69, but our contracted rate is $1500.00, resulting in a $158.31 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-027",
+    "patient": {
+      "name": "David Taylor",
+      "policy_id": "ET-26998800"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "APEX-2025-0127",
+      "date_of_service": "2025-06-12",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 4721.43,
+      "paid_amount": 3777.14,
+      "underpayment_amount": 278.57
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: David Taylor (Policy ID: ET-26998800)\nClaim ID: APEX-2025-0127\n\nSubject: Appeal for Underpayment of Claim APEX-2025-0127\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-06-12. The claim was allowed at $4721.43, but our contracted rate is $5000.00, resulting in a $278.57 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-028",
+    "patient": {
+      "name": "Richard Brown",
+      "policy_id": "ET-90603704"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "REGIONAL-2025-0128",
+      "date_of_service": "2025-05-26",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Richard Brown (Policy ID: ET-90603704)\nClaim ID: REGIONAL-2025-0128\n\nSubject: Appeal for Denial of Claim REGIONAL-2025-0128 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-029",
+    "patient": {
+      "name": "Jennifer Anderson",
+      "policy_id": "XJ-23136582"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "UNIVERSITY-2025-0129",
+      "date_of_service": "2025-08-01",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 3939.81,
+      "paid_amount": 3151.85,
+      "underpayment_amount": 1060.19
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: Jennifer Anderson (Policy ID: XJ-23136582)\nClaim ID: UNIVERSITY-2025-0129\n\nSubject: Appeal for Underpayment of Claim UNIVERSITY-2025-0129\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-08-01. The claim was allowed at $3939.81, but our contracted rate is $5000.00, resulting in a $1060.19 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-030",
+    "patient": {
+      "name": "Charles Taylor",
+      "policy_id": "YK-85265416"
+    },
+    "provider": {
+      "name": "City Medical Center"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "CITY-2025-0130",
+      "date_of_service": "2025-07-27",
+      "cpt_code": "27447",
+      "billed_amount": 5000.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 27447.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: City Medical Center\nPatient: Charles Taylor (Policy ID: YK-85265416)\nClaim ID: CITY-2025-0130\n\nSubject: Appeal for Denial of Claim CITY-2025-0130 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 27447 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-031",
+    "patient": {
+      "name": "Mary Jones",
+      "policy_id": "AH-73891823"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GENERAL-2025-0131",
+      "date_of_service": "2025-05-19",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1419.86,
+      "paid_amount": 1135.89,
+      "underpayment_amount": 80.14
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Mary Jones (Policy ID: AH-73891823)\nClaim ID: GENERAL-2025-0131\n\nSubject: Appeal for Underpayment of Claim GENERAL-2025-0131\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-05-19. The claim was allowed at $1419.86, but our contracted rate is $1500.00, resulting in a $80.14 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-032",
+    "patient": {
+      "name": "Robert Moore",
+      "policy_id": "DS-81134268"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "REGIONAL-2025-0132",
+      "date_of_service": "2025-07-06",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 4013.91,
+      "paid_amount": 3211.13,
+      "underpayment_amount": 986.09
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Robert Moore (Policy ID: DS-81134268)\nClaim ID: REGIONAL-2025-0132\n\nSubject: Appeal for Underpayment of Claim REGIONAL-2025-0132\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-07-06. The claim was allowed at $4013.91, but our contracted rate is $5000.00, resulting in a $986.09 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-033",
+    "patient": {
+      "name": "Laura Anderson",
+      "policy_id": "DS-25447192"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "COMMUNITY-2025-0133",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: Laura Anderson (Policy ID: DS-25447192)\nClaim ID: COMMUNITY-2025-0133\n\nSubject: Appeal for Denial of Claim COMMUNITY-2025-0133 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-034",
+    "patient": {
+      "name": "William Johnson",
+      "policy_id": "ET-72647758"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "REGIONAL-2025-0134",
+      "date_of_service": "2025-07-06",
+      "cpt_code": "43239",
+      "billed_amount": 1200.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 43239.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: William Johnson (Policy ID: ET-72647758)\nClaim ID: REGIONAL-2025-0134\n\nSubject: Appeal for Denial of Claim REGIONAL-2025-0134 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 43239 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-035",
+    "patient": {
+      "name": "Susan Garcia",
+      "policy_id": "ET-11881735"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "ORTHO-2025-0135",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1133.5,
+      "paid_amount": 906.8,
+      "underpayment_amount": 366.5
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: Susan Garcia (Policy ID: ET-11881735)\nClaim ID: ORTHO-2025-0135\n\nSubject: Appeal for Underpayment of Claim ORTHO-2025-0135\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-06-25. The claim was allowed at $1133.50, but our contracted rate is $1500.00, resulting in a $366.50 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-036",
+    "patient": {
+      "name": "Linda Smith",
+      "policy_id": "YK-78726521"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "UNIVERSITY-2025-0136",
+      "date_of_service": "2025-06-08",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 218.72,
+      "paid_amount": 174.98,
+      "underpayment_amount": 31.28
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: Linda Smith (Policy ID: YK-78726521)\nClaim ID: UNIVERSITY-2025-0136\n\nSubject: Appeal for Underpayment of Claim UNIVERSITY-2025-0136\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-06-08. The claim was allowed at $218.72, but our contracted rate is $250.00, resulting in a $31.28 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-037",
+    "patient": {
+      "name": "Michael Anderson",
+      "policy_id": "GV-96695279"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "COMMUNITY-2025-0137",
+      "date_of_service": "2025-06-05",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: Michael Anderson (Policy ID: GV-96695279)\nClaim ID: COMMUNITY-2025-0137\n\nSubject: Appeal for Denial of Claim COMMUNITY-2025-0137 - Administrative Error\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-06-02, reference #P474246. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-038",
+    "patient": {
+      "name": "Elizabeth Johnson",
+      "policy_id": "BF-28434789"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GENERAL-2025-0138",
+      "date_of_service": "2025-05-24",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2043.25,
+      "paid_amount": 1634.6,
+      "underpayment_amount": 456.75
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Elizabeth Johnson (Policy ID: BF-28434789)\nClaim ID: GENERAL-2025-0138\n\nSubject: Appeal for Underpayment of Claim GENERAL-2025-0138\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-05-24. The claim was allowed at $2043.25, but our contracted rate is $2500.00, resulting in a $456.75 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-039",
+    "patient": {
+      "name": "David Miller",
+      "policy_id": "BF-35323533"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "APEX-2025-0139",
+      "date_of_service": "2025-05-27",
+      "cpt_code": "20610",
+      "billed_amount": 250.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 20610.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: David Miller (Policy ID: BF-35323533)\nClaim ID: APEX-2025-0139\n\nSubject: Appeal for Denial of Claim APEX-2025-0139 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 20610 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-040",
+    "patient": {
+      "name": "Charles Davis",
+      "policy_id": "AH-73453738"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "REGIONAL-2025-0140",
+      "date_of_service": "2025-08-05",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1282.72,
+      "paid_amount": 1026.18,
+      "underpayment_amount": 217.28
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Charles Davis (Policy ID: AH-73453738)\nClaim ID: REGIONAL-2025-0140\n\nSubject: Appeal for Underpayment of Claim REGIONAL-2025-0140\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-08-05. The claim was allowed at $1282.72, but our contracted rate is $1500.00, resulting in a $217.28 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-041",
+    "patient": {
+      "name": "Jessica Rodriguez",
+      "policy_id": "ET-92984920"
+    },
+    "provider": {
+      "name": "Pinnacle Health"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "PINNACLE-2025-0141",
+      "date_of_service": "2025-06-21",
+      "cpt_code": "63030",
+      "billed_amount": 2500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 63030.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Pinnacle Health\nPatient: Jessica Rodriguez (Policy ID: ET-92984920)\nClaim ID: PINNACLE-2025-0141\n\nSubject: Appeal for Denial of Claim PINNACLE-2025-0141 - Administrative Error\n\nThis is an appeal for the denial of CPT 63030 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-06-19, reference #P463866. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-042",
+    "patient": {
+      "name": "William Taylor",
+      "policy_id": "CR-41716335"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "REGIONAL-2025-0142",
+      "date_of_service": "2025-06-23",
+      "cpt_code": "27447",
+      "billed_amount": 5000.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 27447.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: William Taylor (Policy ID: CR-41716335)\nClaim ID: REGIONAL-2025-0142\n\nSubject: Appeal for Denial of Claim REGIONAL-2025-0142 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 27447 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-043",
+    "patient": {
+      "name": "Laura Williams",
+      "policy_id": "AH-57352382"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "GENERAL-2025-0143",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "43239",
+      "billed_amount": 1200.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 43239.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Laura Williams (Policy ID: AH-57352382)\nClaim ID: GENERAL-2025-0143\n\nSubject: Appeal for Denial of Claim GENERAL-2025-0143 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 43239 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-044",
+    "patient": {
+      "name": "John Martinez",
+      "policy_id": "FU-47805161"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "COMMUNITY-2025-0144",
+      "date_of_service": "2025-06-29",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: John Martinez (Policy ID: FU-47805161)\nClaim ID: COMMUNITY-2025-0144\n\nSubject: Appeal for Denial of Claim COMMUNITY-2025-0144 - Administrative Error\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-06-24, reference #P881358. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-045",
+    "patient": {
+      "name": "Mary Garcia",
+      "policy_id": "YK-99187376"
+    },
+    "provider": {
+      "name": "Metro Health Clinic"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "METRO-2025-0145",
+      "date_of_service": "2025-07-28",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 208.51,
+      "paid_amount": 166.81,
+      "underpayment_amount": 41.49
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Metro Health Clinic\nPatient: Mary Garcia (Policy ID: YK-99187376)\nClaim ID: METRO-2025-0145\n\nSubject: Appeal for Underpayment of Claim METRO-2025-0145\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-28. The claim was allowed at $208.51, but our contracted rate is $250.00, resulting in a $41.49 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-046",
+    "patient": {
+      "name": "Richard Thomas",
+      "policy_id": "BF-97427848"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "APEX-2025-0146",
+      "date_of_service": "2025-07-26",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 213.62,
+      "paid_amount": 170.9,
+      "underpayment_amount": 36.38
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Richard Thomas (Policy ID: BF-97427848)\nClaim ID: APEX-2025-0146\n\nSubject: Appeal for Underpayment of Claim APEX-2025-0146\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-26. The claim was allowed at $213.62, but our contracted rate is $250.00, resulting in a $36.38 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-047",
+    "patient": {
+      "name": "James Miller",
+      "policy_id": "AH-18931124"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "ORTHO-2025-0147",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1184.85,
+      "paid_amount": 947.88,
+      "underpayment_amount": 315.15
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: James Miller (Policy ID: AH-18931124)\nClaim ID: ORTHO-2025-0147\n\nSubject: Appeal for Underpayment of Claim ORTHO-2025-0147\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-06-25. The claim was allowed at $1184.85, but our contracted rate is $1500.00, resulting in a $315.15 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-048",
+    "patient": {
+      "name": "Patricia Moore",
+      "policy_id": "DS-88896082"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "APEX-2025-0148",
+      "date_of_service": "2025-05-24",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1341.69,
+      "paid_amount": 1073.35,
+      "underpayment_amount": 158.31
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Patricia Moore (Policy ID: DS-88896082)\nClaim ID: APEX-2025-0148\n\nSubject: Appeal for Underpayment of Claim APEX-2025-0148\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-05-24. The claim was allowed at $1341.69, but our contracted rate is $1500.00, resulting in a $158.31 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-049",
+    "patient": {
+      "name": "Laura Taylor",
+      "policy_id": "ET-26998800"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "APEX-2025-0149",
+      "date_of_service": "2025-06-12",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 4721.43,
+      "paid_amount": 3777.14,
+      "underpayment_amount": 278.57
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Laura Taylor (Policy ID: ET-26998800)\nClaim ID: APEX-2025-0149\n\nSubject: Appeal for Underpayment of Claim APEX-2025-0149\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-06-12. The claim was allowed at $4721.43, but our contracted rate is $5000.00, resulting in a $278.57 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-050",
+    "patient": {
+      "name": "David Brown",
+      "policy_id": "ET-90603704"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "REGIONAL-2025-0150",
+      "date_of_service": "2025-05-26",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: David Brown (Policy ID: ET-90603704)\nClaim ID: REGIONAL-2025-0150\n\nSubject: Appeal for Denial of Claim REGIONAL-2025-0150 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-051",
+    "patient": {
+      "name": "Susan Anderson",
+      "policy_id": "XJ-23136582"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "UNIVERSITY-2025-0151",
+      "date_of_service": "2025-08-01",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 3939.81,
+      "paid_amount": 3151.85,
+      "underpayment_amount": 1060.19
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: Susan Anderson (Policy ID: XJ-23136582)\nClaim ID: UNIVERSITY-2025-0151\n\nSubject: Appeal for Underpayment of Claim UNIVERSITY-2025-0151\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-08-01. The claim was allowed at $3939.81, but our contracted rate is $5000.00, resulting in a $1060.19 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-052",
+    "patient": {
+      "name": "James Taylor",
+      "policy_id": "YK-85265416"
+    },
+    "provider": {
+      "name": "City Medical Center"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "CITY-2025-0152",
+      "date_of_service": "2025-07-27",
+      "cpt_code": "27447",
+      "billed_amount": 5000.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 27447.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: City Medical Center\nPatient: James Taylor (Policy ID: YK-85265416)\nClaim ID: CITY-2025-0152\n\nSubject: Appeal for Denial of Claim CITY-2025-0152 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 27447 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-053",
+    "patient": {
+      "name": "Linda Martinez",
+      "policy_id": "DS-81028472"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "UNIVERSITY-2025-0153",
+      "date_of_service": "2025-07-11",
+      "cpt_code": "43239",
+      "billed_amount": 1200.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 43239.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: Linda Martinez (Policy ID: DS-81028472)\nClaim ID: UNIVERSITY-2025-0153\n\nSubject: Appeal for Denial of Claim UNIVERSITY-2025-0153 - Administrative Error\n\nThis is an appeal for the denial of CPT 43239 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-07-09, reference #P789123. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-054",
+    "patient": {
+      "name": "Robert Miller",
+      "policy_id": "CR-40182749"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "RS-2025-0154",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2250.0,
+      "paid_amount": 1800.0,
+      "underpayment_amount": 250.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Robert Miller (Policy ID: CR-40182749)\nClaim ID: RS-2025-0154\n\nSubject: Appeal for Underpayment of Claim RS-2025-0154\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-25. The claim was allowed at $2250.00, but our contracted rate is $2500.00, resulting in a $250.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-055",
+    "patient": {
+      "name": "Laura Jones",
+      "policy_id": "BF-82017482"
+    },
+    "provider": {
+      "name": "City Medical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "CMC-2025-0155",
+      "date_of_service": "2025-07-15",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 200.0,
+      "paid_amount": 160.0,
+      "underpayment_amount": 50.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: City Medical Center\nPatient: Laura Jones (Policy ID: BF-82017482)\nClaim ID: CMC-2025-0155\n\nSubject: Appeal for Underpayment of Claim CMC-2025-0155\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-15. The claim was allowed at $200.00, but our contracted rate is $250.00, resulting in a $50.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-056",
+    "patient": {
+      "name": "Jennifer Brown",
+      "policy_id": "AH-58271049"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "CCO-2025-0156",
+      "date_of_service": "2025-08-01",
+      "cpt_code": "27447",
+      "billed_amount": 5000.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 27447.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: Jennifer Brown (Policy ID: AH-58271049)\nClaim ID: CCO-2025-0156\n\nSubject: Appeal for Denial of Claim CCO-2025-0156 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 27447 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-057",
+    "patient": {
+      "name": "Susan Williams",
+      "policy_id": "ZG-12847593"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GH-2025-0157",
+      "date_of_service": "2025-05-20",
+      "cpt_code": "43239",
+      "contracted_rate": 1200.0,
+      "billed_amount": 1200.0,
+      "allowed_amount": 1000.0,
+      "paid_amount": 800.0,
+      "underpayment_amount": 200.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Susan Williams (Policy ID: ZG-12847593)\nClaim ID: GH-2025-0157\n\nSubject: Appeal for Underpayment of Claim GH-2025-0157\n\nThis is a formal appeal for the underpayment of CPT code 43239, serviced on 2025-05-20. The claim was allowed at $1000.00, but our contracted rate is $1200.00, resulting in a $200.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-058",
+    "patient": {
+      "name": "Richard Smith",
+      "policy_id": "YK-94720184"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "ASC-2025-0158",
+      "date_of_service": "2025-07-01",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Richard Smith (Policy ID: YK-94720184)\nClaim ID: ASC-2025-0158\n\nSubject: Appeal for Denial of Claim ASC-2025-0158 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-059",
+    "patient": {
+      "name": "Michael Johnson",
+      "policy_id": "XJ-73849201"
+    },
+    "provider": {
+      "name": "Metro Health Clinic"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "MHC-2025-0159",
+      "date_of_service": "2025-06-10",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2100.0,
+      "paid_amount": 1680.0,
+      "underpayment_amount": 400.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Metro Health Clinic\nPatient: Michael Johnson (Policy ID: XJ-73849201)\nClaim ID: MHC-2025-0159\n\nSubject: Appeal for Underpayment of Claim MHC-2025-0159\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-10. The claim was allowed at $2100.00, but our contracted rate is $2500.00, resulting in a $400.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-060",
+    "patient": {
+      "name": "Elizabeth Martinez",
+      "policy_id": "FU-29384710"
+    },
+    "provider": {
+      "name": "Pinnacle Health"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "PH-2025-0160",
+      "date_of_service": "2025-07-29",
+      "cpt_code": "20610",
+      "billed_amount": 250.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 20610.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Pinnacle Health\nPatient: Elizabeth Martinez (Policy ID: FU-29384710)\nClaim ID: PH-2025-0160\n\nSubject: Appeal for Denial of Claim PH-2025-0160 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 20610 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-061",
+    "patient": {
+      "name": "Mary Wilson",
+      "policy_id": "GV-38471029"
+    },
+    "provider": {
+      "name": "Medical City Plano"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "MCP-2025-0161",
+      "date_of_service": "2025-07-02",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1350.0,
+      "paid_amount": 1080.0,
+      "underpayment_amount": 150.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Medical City Plano\nPatient: Mary Wilson (Policy ID: GV-38471029)\nClaim ID: MCP-2025-0161\n\nSubject: Appeal for Underpayment of Claim MCP-2025-0161\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-07-02. The claim was allowed at $1350.00, but our contracted rate is $1500.00, resulting in a $150.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-062",
+    "patient": {
+      "name": "William Garcia",
+      "policy_id": "ET-10293847"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "OT-2025-0162",
+      "date_of_service": "2025-08-05",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 4500.0,
+      "paid_amount": 3600.0,
+      "underpayment_amount": 500.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: William Garcia (Policy ID: ET-10293847)\nClaim ID: OT-2025-0162\n\nSubject: Appeal for Underpayment of Claim OT-2025-0162\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-08-05. The claim was allowed at $4500.00, but our contracted rate is $5000.00, resulting in a $500.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-063",
+    "patient": {
+      "name": "James Jones",
+      "policy_id": "BF-82017482"
+    },
+    "provider": {
+      "name": "City Medical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "CMC-2025-0163",
+      "date_of_service": "2025-07-15",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 200.0,
+      "paid_amount": 160.0,
+      "underpayment_amount": 50.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: City Medical Center\nPatient: James Jones (Policy ID: BF-82017482)\nClaim ID: CMC-2025-0163\n\nSubject: Appeal for Underpayment of Claim CMC-2025-0163\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-15. The claim was allowed at $200.00, but our contracted rate is $250.00, resulting in a $50.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-064",
+    "patient": {
+      "name": "Charles Miller",
+      "policy_id": "CR-40182749"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "RS-2025-0164",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2250.0,
+      "paid_amount": 1800.0,
+      "underpayment_amount": 250.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Charles Miller (Policy ID: CR-40182749)\nClaim ID: RS-2025-0164\n\nSubject: Appeal for Underpayment of Claim RS-2025-0164\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-25. The claim was allowed at $2250.00, but our contracted rate is $2500.00, resulting in a $250.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-065",
+    "patient": {
+      "name": "Jessica Davis",
+      "policy_id": "DS-81028472"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "UH-2025-0165",
+      "date_of_service": "2025-07-11",
+      "cpt_code": "43239",
+      "billed_amount": 1200.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 43239.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: Jessica Davis (Policy ID: DS-81028472)\nClaim ID: UH-2025-0165\n\nSubject: Appeal for Denial of Claim UH-2025-0165 - Administrative Error\n\nThis is an appeal for the denial of CPT 43239 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-07-09, reference #P789123. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-066",
+    "patient": {
+      "name": "Laura Williams",
+      "policy_id": "ZG-12847593"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GH-2025-0166",
+      "date_of_service": "2025-05-20",
+      "cpt_code": "43239",
+      "contracted_rate": 1200.0,
+      "billed_amount": 1200.0,
+      "allowed_amount": 1000.0,
+      "paid_amount": 800.0,
+      "underpayment_amount": 200.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Laura Williams (Policy ID: ZG-12847593)\nClaim ID: GH-2025-0166\n\nSubject: Appeal for Underpayment of Claim GH-2025-0166\n\nThis is a formal appeal for the underpayment of CPT code 43239, serviced on 2025-05-20. The claim was allowed at $1000.00, but our contracted rate is $1200.00, resulting in a $200.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-067",
+    "patient": {
+      "name": "Robert Smith",
+      "policy_id": "YK-94720184"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "ASC-2025-0167",
+      "date_of_service": "2025-07-01",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Robert Smith (Policy ID: YK-94720184)\nClaim ID: ASC-2025-0167\n\nSubject: Appeal for Denial of Claim ASC-2025-0167 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-068",
+    "patient": {
+      "name": "Linda Johnson",
+      "policy_id": "XJ-73849201"
+    },
+    "provider": {
+      "name": "Metro Health Clinic"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "MHC-2025-0168",
+      "date_of_service": "2025-06-10",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2100.0,
+      "paid_amount": 1680.0,
+      "underpayment_amount": 400.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Metro Health Clinic\nPatient: Linda Johnson (Policy ID: XJ-73849201)\nClaim ID: MHC-2025-0168\n\nSubject: Appeal for Underpayment of Claim MHC-2025-0168\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-10. The claim was allowed at $2100.00, but our contracted rate is $2500.00, resulting in a $400.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-069",
+    "patient": {
+      "name": "Jennifer Brown",
+      "policy_id": "AH-58271049"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "CCO-2025-0169",
+      "date_of_service": "2025-08-01",
+      "cpt_code": "27447",
+      "billed_amount": 5000.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 27447.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: Jennifer Brown (Policy ID: AH-58271049)\nClaim ID: CCO-2025-0169\n\nSubject: Appeal for Denial of Claim CCO-2025-0169 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 27447 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-070",
+    "patient": {
+      "name": "Patricia Rodriguez",
+      "policy_id": "FU-29384710"
+    },
+    "provider": {
+      "name": "Pinnacle Health"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "PH-2025-0170",
+      "date_of_service": "2025-07-29",
+      "cpt_code": "20610",
+      "billed_amount": 250.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 20610.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Pinnacle Health\nPatient: Patricia Rodriguez (Policy ID: FU-29384710)\nClaim ID: PH-2025-0170\n\nSubject: Appeal for Denial of Claim PH-2025-0170 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 20610 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-071",
+    "patient": {
+      "name": "David Wilson",
+      "policy_id": "GV-38471029"
+    },
+    "provider": {
+      "name": "Medical City Plano"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "MCP-2025-0171",
+      "date_of_service": "2025-07-02",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1350.0,
+      "paid_amount": 1080.0,
+      "underpayment_amount": 150.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Medical City Plano\nPatient: David Wilson (Policy ID: GV-38471029)\nClaim ID: MCP-2025-0171\n\nSubject: Appeal for Underpayment of Claim MCP-2025-0171\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-07-02. The claim was allowed at $1350.00, but our contracted rate is $1500.00, resulting in a $150.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-072",
+    "patient": {
+      "name": "James Garcia",
+      "policy_id": "ET-10293847"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "OT-2025-0172",
+      "date_of_service": "2025-08-05",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 4500.0,
+      "paid_amount": 3600.0,
+      "underpayment_amount": 500.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: James Garcia (Policy ID: ET-10293847)\nClaim ID: OT-2025-0172\n\nSubject: Appeal for Underpayment of Claim OT-2025-0172\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-08-05. The claim was allowed at $4500.00, but our contracted rate is $5000.00, resulting in a $500.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-073",
+    "patient": {
+      "name": "Linda Martinez",
+      "policy_id": "DS-81028472"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "UH-2025-0173",
+      "date_of_service": "2025-07-11",
+      "cpt_code": "43239",
+      "billed_amount": 1200.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 43239.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: Linda Martinez (Policy ID: DS-81028472)\nClaim ID: UH-2025-0173\n\nSubject: Appeal for Denial of Claim UH-2025-0173 - Administrative Error\n\nThis is an appeal for the denial of CPT 43239 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-07-09, reference #P789123. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-074",
+    "patient": {
+      "name": "Robert Miller",
+      "policy_id": "CR-40182749"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "RS-2025-0174",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2250.0,
+      "paid_amount": 1800.0,
+      "underpayment_amount": 250.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Robert Miller (Policy ID: CR-40182749)\nClaim ID: RS-2025-0174\n\nSubject: Appeal for Underpayment of Claim RS-2025-0174\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-25. The claim was allowed at $2250.00, but our contracted rate is $2500.00, resulting in a $250.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-075",
+    "patient": {
+      "name": "Laura Jones",
+      "policy_id": "BF-82017482"
+    },
+    "provider": {
+      "name": "City Medical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "CMC-2025-0175",
+      "date_of_service": "2025-07-15",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 200.0,
+      "paid_amount": 160.0,
+      "underpayment_amount": 50.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: City Medical Center\nPatient: Laura Jones (Policy ID: BF-82017482)\nClaim ID: CMC-2025-0175\n\nSubject: Appeal for Underpayment of Claim CMC-2025-0175\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-15. The claim was allowed at $200.00, but our contracted rate is $250.00, resulting in a $50.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-076",
+    "patient": {
+      "name": "Jennifer Brown",
+      "policy_id": "AH-58271049"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "CCO-2025-0176",
+      "date_of_service": "2025-08-01",
+      "cpt_code": "27447",
+      "billed_amount": 5000.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 27447.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: Jennifer Brown (Policy ID: AH-58271049)\nClaim ID: CCO-2025-0176\n\nSubject: Appeal for Denial of Claim CCO-2025-0176 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 27447 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-077",
+    "patient": {
+      "name": "Susan Williams",
+      "policy_id": "ZG-12847593"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GH-2025-0177",
+      "date_of_service": "2025-05-20",
+      "cpt_code": "43239",
+      "contracted_rate": 1200.0,
+      "billed_amount": 1200.0,
+      "allowed_amount": 1000.0,
+      "paid_amount": 800.0,
+      "underpayment_amount": 200.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Susan Williams (Policy ID: ZG-12847593)\nClaim ID: GH-2025-0177\n\nSubject: Appeal for Underpayment of Claim GH-2025-0177\n\nThis is a formal appeal for the underpayment of CPT code 43239, serviced on 2025-05-20. The claim was allowed at $1000.00, but our contracted rate is $1200.00, resulting in a $200.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-078",
+    "patient": {
+      "name": "Richard Smith",
+      "policy_id": "YK-94720184"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "ASC-2025-0178",
+      "date_of_service": "2025-07-01",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Richard Smith (Policy ID: YK-94720184)\nClaim ID: ASC-2025-0178\n\nSubject: Appeal for Denial of Claim ASC-2025-0178 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-079",
+    "patient": {
+      "name": "Michael Johnson",
+      "policy_id": "XJ-73849201"
+    },
+    "provider": {
+      "name": "Metro Health Clinic"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "MHC-2025-0179",
+      "date_of_service": "2025-06-10",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2100.0,
+      "paid_amount": 1680.0,
+      "underpayment_amount": 400.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Metro Health Clinic\nPatient: Michael Johnson (Policy ID: XJ-73849201)\nClaim ID: MHC-2025-0179\n\nSubject: Appeal for Underpayment of Claim MHC-2025-0179\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-10. The claim was allowed at $2100.00, but our contracted rate is $2500.00, resulting in a $400.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-080",
+    "patient": {
+      "name": "Elizabeth Martinez",
+      "policy_id": "FU-29384710"
+    },
+    "provider": {
+      "name": "Pinnacle Health"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "PH-2025-0180",
+      "date_of_service": "2025-07-29",
+      "cpt_code": "20610",
+      "billed_amount": 250.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 20610.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Pinnacle Health\nPatient: Elizabeth Martinez (Policy ID: FU-29384710)\nClaim ID: PH-2025-0180\n\nSubject: Appeal for Denial of Claim PH-2025-0180 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 20610 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-081",
+    "patient": {
+      "name": "Mary Wilson",
+      "policy_id": "GV-38471029"
+    },
+    "provider": {
+      "name": "Medical City Plano"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "MCP-2025-0181",
+      "date_of_service": "2025-07-02",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1350.0,
+      "paid_amount": 1080.0,
+      "underpayment_amount": 150.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Medical City Plano\nPatient: Mary Wilson (Policy ID: GV-38471029)\nClaim ID: MCP-2025-0181\n\nSubject: Appeal for Underpayment of Claim MCP-2025-0181\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-07-02. The claim was allowed at $1350.00, but our contracted rate is $1500.00, resulting in a $150.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-082",
+    "patient": {
+      "name": "William Garcia",
+      "policy_id": "ET-10293847"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "OT-2025-0182",
+      "date_of_service": "2025-08-05",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 4500.0,
+      "paid_amount": 3600.0,
+      "underpayment_amount": 500.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: William Garcia (Policy ID: ET-10293847)\nClaim ID: OT-2025-0182\n\nSubject: Appeal for Underpayment of Claim OT-2025-0182\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-08-05. The claim was allowed at $4500.00, but our contracted rate is $5000.00, resulting in a $500.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-083",
+    "patient": {
+      "name": "James Jones",
+      "policy_id": "BF-82017482"
+    },
+    "provider": {
+      "name": "City Medical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "CMC-2025-0183",
+      "date_of_service": "2025-07-15",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 200.0,
+      "paid_amount": 160.0,
+      "underpayment_amount": 50.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: City Medical Center\nPatient: James Jones (Policy ID: BF-82017482)\nClaim ID: CMC-2025-0183\n\nSubject: Appeal for Underpayment of Claim CMC-2025-0183\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-15. The claim was allowed at $200.00, but our contracted rate is $250.00, resulting in a $50.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-084",
+    "patient": {
+      "name": "Charles Miller",
+      "policy_id": "CR-40182749"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "RS-2025-0184",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2250.0,
+      "paid_amount": 1800.0,
+      "underpayment_amount": 250.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Charles Miller (Policy ID: CR-40182749)\nClaim ID: RS-2025-0184\n\nSubject: Appeal for Underpayment of Claim RS-2025-0184\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-25. The claim was allowed at $2250.00, but our contracted rate is $2500.00, resulting in a $250.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-085",
+    "patient": {
+      "name": "Laura Davis",
+      "policy_id": "DS-81028472"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "UH-2025-0185",
+      "date_of_service": "2025-07-11",
+      "cpt_code": "43239",
+      "billed_amount": 1200.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 43239.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: Laura Davis (Policy ID: DS-81028472)\nClaim ID: UH-2025-0185\n\nSubject: Appeal for Denial of Claim UH-2025-0185 - Administrative Error\n\nThis is an appeal for the denial of CPT 43239 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-07-09, reference #P789123. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-086",
+    "patient": {
+      "name": "Robert Williams",
+      "policy_id": "ZG-12847593"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GH-2025-0186",
+      "date_of_service": "2025-05-20",
+      "cpt_code": "43239",
+      "contracted_rate": 1200.0,
+      "billed_amount": 1200.0,
+      "allowed_amount": 1000.0,
+      "paid_amount": 800.0,
+      "underpayment_amount": 200.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Robert Williams (Policy ID: ZG-12847593)\nClaim ID: GH-2025-0186\n\nSubject: Appeal for Underpayment of Claim GH-2025-0186\n\nThis is a formal appeal for the underpayment of CPT code 43239, serviced on 2025-05-20. The claim was allowed at $1000.00, but our contracted rate is $1200.00, resulting in a $200.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-087",
+    "patient": {
+      "name": "Linda Smith",
+      "policy_id": "YK-94720184"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "ASC-2025-0187",
+      "date_of_service": "2025-07-01",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Linda Smith (Policy ID: YK-94720184)\nClaim ID: ASC-2025-0187\n\nSubject: Appeal for Denial of Claim ASC-2025-0187 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-088",
+    "patient": {
+      "name": "Mary Johnson",
+      "policy_id": "XJ-73849201"
+    },
+    "provider": {
+      "name": "Metro Health Clinic"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "MHC-2025-0188",
+      "date_of_service": "2025-06-10",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2100.0,
+      "paid_amount": 1680.0,
+      "underpayment_amount": 400.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Metro Health Clinic\nPatient: Mary Johnson (Policy ID: XJ-73849201)\nClaim ID: MHC-2025-0188\n\nSubject: Appeal for Underpayment of Claim MHC-2025-0188\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-10. The claim was allowed at $2100.00, but our contracted rate is $2500.00, resulting in a $400.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-089",
+    "patient": {
+      "name": "Jennifer Brown",
+      "policy_id": "AH-58271049"
+    },
+    "provider": {
+      "name": "Community Care Orthopedics"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "CCO-2025-0189",
+      "date_of_service": "2025-08-01",
+      "cpt_code": "27447",
+      "billed_amount": 5000.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 27447.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Community Care Orthopedics\nPatient: Jennifer Brown (Policy ID: AH-58271049)\nClaim ID: CCO-2025-0189\n\nSubject: Appeal for Denial of Claim CCO-2025-0189 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 27447 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-090",
+    "patient": {
+      "name": "Elizabeth Rodriguez",
+      "policy_id": "FU-29384710"
+    },
+    "provider": {
+      "name": "Pinnacle Health"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "PH-2025-0190",
+      "date_of_service": "2025-07-29",
+      "cpt_code": "20610",
+      "billed_amount": 250.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 20610.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Pinnacle Health\nPatient: Elizabeth Rodriguez (Policy ID: FU-29384710)\nClaim ID: PH-2025-0190\n\nSubject: Appeal for Denial of Claim PH-2025-0190 - Retroactive Authorization Request\n\nThis is an appeal for the denial of CPT 20610 due to lack of pre-authorization. The procedure was determined to be medically necessary at the time of service. We are requesting a retroactive review and authorization for this claim. Medical documentation is attached for your review. We believe it clearly demonstrates medical necessity, and payment is warranted."
+  },
+  {
+    "case_id": "CASE-091",
+    "patient": {
+      "name": "James Wilson",
+      "policy_id": "GV-38471029"
+    },
+    "provider": {
+      "name": "Medical City Plano"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "MCP-2025-0191",
+      "date_of_service": "2025-07-02",
+      "cpt_code": "29881",
+      "contracted_rate": 1500.0,
+      "billed_amount": 1500.0,
+      "allowed_amount": 1350.0,
+      "paid_amount": 1080.0,
+      "underpayment_amount": 150.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Medical City Plano\nPatient: James Wilson (Policy ID: GV-38471029)\nClaim ID: MCP-2025-0191\n\nSubject: Appeal for Underpayment of Claim MCP-2025-0191\n\nThis is a formal appeal for the underpayment of CPT code 29881, serviced on 2025-07-02. The claim was allowed at $1350.00, but our contracted rate is $1500.00, resulting in a $150.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-092",
+    "patient": {
+      "name": "William Garcia",
+      "policy_id": "ET-10293847"
+    },
+    "provider": {
+      "name": "Ortho Texas"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "OT-2025-0192",
+      "date_of_service": "2025-08-05",
+      "cpt_code": "27447",
+      "contracted_rate": 5000.0,
+      "billed_amount": 5000.0,
+      "allowed_amount": 4500.0,
+      "paid_amount": 3600.0,
+      "underpayment_amount": 500.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Ortho Texas\nPatient: William Garcia (Policy ID: ET-10293847)\nClaim ID: OT-2025-0192\n\nSubject: Appeal for Underpayment of Claim OT-2025-0192\n\nThis is a formal appeal for the underpayment of CPT code 27447, serviced on 2025-08-05. The claim was allowed at $4500.00, but our contracted rate is $5000.00, resulting in a $500.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-093",
+    "patient": {
+      "name": "Mary Jones",
+      "policy_id": "BF-82017482"
+    },
+    "provider": {
+      "name": "City Medical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "CMC-2025-0193",
+      "date_of_service": "2025-07-15",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 200.0,
+      "paid_amount": 160.0,
+      "underpayment_amount": 50.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: City Medical Center\nPatient: Mary Jones (Policy ID: BF-82017482)\nClaim ID: CMC-2025-0193\n\nSubject: Appeal for Underpayment of Claim CMC-2025-0193\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-07-15. The claim was allowed at $200.00, but our contracted rate is $250.00, resulting in a $50.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-094",
+    "patient": {
+      "name": "Michael Miller",
+      "policy_id": "CR-40182749"
+    },
+    "provider": {
+      "name": "Regional Specialists"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "RS-2025-0194",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2250.0,
+      "paid_amount": 1800.0,
+      "underpayment_amount": 250.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Regional Specialists\nPatient: Michael Miller (Policy ID: CR-40182749)\nClaim ID: RS-2025-0194\n\nSubject: Appeal for Underpayment of Claim RS-2025-0194\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-25. The claim was allowed at $2250.00, but our contracted rate is $2500.00, resulting in a $250.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-095",
+    "patient": {
+      "name": "Jessica Davis",
+      "policy_id": "DS-81028472"
+    },
+    "provider": {
+      "name": "University Hospital"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "UH-2025-0195",
+      "date_of_service": "2025-07-11",
+      "cpt_code": "43239",
+      "billed_amount": 1200.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 43239.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: University Hospital\nPatient: Jessica Davis (Policy ID: DS-81028472)\nClaim ID: UH-2025-0195\n\nSubject: Appeal for Denial of Claim UH-2025-0195 - Administrative Error\n\nThis is an appeal for the denial of CPT 43239 due to lack of pre-authorization. Our records indicate an authorization request was submitted via your provider portal on 2025-07-09, reference #P789123. However, a technical issue on the portal prevented the authorization from being finalized. Given that we made a good-faith effort to comply with procedure, we request a retroactive authorization and payment for this medically necessary service."
+  },
+  {
+    "case_id": "CASE-096",
+    "patient": {
+      "name": "Laura Williams",
+      "policy_id": "ZG-12847593"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GH-2025-0196",
+      "date_of_service": "2025-05-20",
+      "cpt_code": "43239",
+      "contracted_rate": 1200.0,
+      "billed_amount": 1200.0,
+      "allowed_amount": 1000.0,
+      "paid_amount": 800.0,
+      "underpayment_amount": 200.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Laura Williams (Policy ID: ZG-12847593)\nClaim ID: GH-2025-0196\n\nSubject: Appeal for Underpayment of Claim GH-2025-0196\n\nThis is a formal appeal for the underpayment of CPT code 43239, serviced on 2025-05-20. The claim was allowed at $1000.00, but our contracted rate is $1200.00, resulting in a $200.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-097",
+    "patient": {
+      "name": "Robert Smith",
+      "policy_id": "YK-94720184"
+    },
+    "provider": {
+      "name": "Apex Surgical Center"
+    },
+    "scenario_type": "PreAuth_Denial",
+    "claim": {
+      "id": "ASC-2025-0197",
+      "date_of_service": "2025-07-01",
+      "cpt_code": "29881",
+      "billed_amount": 1500.0
+    },
+    "denial_reason": "Failure to obtain pre-authorization for CPT 29881.",
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Apex Surgical Center\nPatient: Robert Smith (Policy ID: YK-94720184)\nClaim ID: ASC-2025-0197\n\nSubject: Appeal for Denial of Claim ASC-2025-0197 - Urgent Medical Circumstances\n\nThis is an appeal for the denial of CPT 29881 due to lack of pre-authorization. The patient's condition worsened rapidly, making it medically necessary to perform the procedure immediately to prevent serious jeopardy to the patient's health and ability to regain maximum function. Per the DOL's claims procedure regulation, denying a claim under circumstances where obtaining prior approval is impossible or would jeopardize the claimant's health is considered an undue inhibition of the claims process. We request a waiver of the pre-auth requirement and payment based on medical necessity."
+  },
+  {
+    "case_id": "CASE-098",
+    "patient": {
+      "name": "Linda Johnson",
+      "policy_id": "XJ-73849201"
+    },
+    "provider": {
+      "name": "Metro Health Clinic"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "MHC-2025-0198",
+      "date_of_service": "2025-06-10",
+      "cpt_code": "63030",
+      "contracted_rate": 2500.0,
+      "billed_amount": 2500.0,
+      "allowed_amount": 2100.0,
+      "paid_amount": 1680.0,
+      "underpayment_amount": 400.0
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: Metro Health Clinic\nPatient: Linda Johnson (Policy ID: XJ-73849201)\nClaim ID: MHC-2025-0198\n\nSubject: Appeal for Underpayment of Claim MHC-2025-0198\n\nThis is a formal appeal for the underpayment of CPT code 63030, serviced on 2025-06-10. The claim was allowed at $2100.00, but our contracted rate is $2500.00, resulting in a $400.00 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-099",
+    "patient": {
+      "name": "Susan Moore",
+      "policy_id": "YK-96837885"
+    },
+    "provider": {
+      "name": "General Hospital"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "GENERAL-2025-0199",
+      "date_of_service": "2025-06-25",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 231.96,
+      "paid_amount": 185.57,
+      "underpayment_amount": 18.04
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: General Hospital\nPatient: Susan Moore (Policy ID: YK-96837885)\nClaim ID: GENERAL-2025-0199\n\nSubject: Appeal for Underpayment of Claim GENERAL-2025-0199\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-06-25. The claim was allowed at $231.96, but our contracted rate is $250.00, resulting in a $18.04 underpayment. We request re-adjudication and payment of the contractual balance."
+  },
+  {
+    "case_id": "CASE-100",
+    "patient": {
+      "name": "Patricia Rodriguez",
+      "policy_id": "ZG-36364838"
+    },
+    "provider": {
+      "name": "City Medical Center"
+    },
+    "scenario_type": "Underpayment",
+    "claim": {
+      "id": "CITY-2025-0200",
+      "date_of_service": "2025-08-14",
+      "cpt_code": "20610",
+      "contracted_rate": 250.0,
+      "billed_amount": 250.0,
+      "allowed_amount": 205.4,
+      "paid_amount": 164.32,
+      "underpayment_amount": 44.6
+    },
+    "gold_standard_appeal_letter": "Date: August 16, 2025\nTo: Payer Appeals Department\nFrom: City Medical Center\nPatient: Patricia Rodriguez (Policy ID: ZG-36364838)\nClaim ID: CITY-2025-0200\n\nSubject: Appeal for Underpayment of Claim CITY-2025-0200\n\nThis is a formal appeal for the underpayment of CPT code 20610, serviced on 2025-08-14. The claim was allowed at $205.40, but our contracted rate is $250.00, resulting in a $44.60 underpayment. We request re-adjudication and payment of the contractual balance."
+  }
+]

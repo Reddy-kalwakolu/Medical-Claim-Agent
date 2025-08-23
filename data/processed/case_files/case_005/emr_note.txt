@@ -1,0 +1,33 @@
+Document 2: Electronic Medical Record (EMR)
+Texas Bone & Joint Institute
+Progress Note
+
+PATIENT: Michael Williams
+DOB: 09/01/1957
+MRN: MW-481129
+DATE OF VISIT: August 1, 2025
+PROVIDER: David Chen, M.D.
+
+SUBJECTIVE:
+Mr. Williams is a 67-year-old male here for management of his crippling left knee pain due to osteoarthritis. He rates the pain as a constant 8/10, which worsens to 10/10 with ambulation. He reports he can no longer work in his woodshop or perform basic home maintenance. He is frustrated and feels his quality of life is poor.
+
+OBJECTIVE:
+Physical Exam: Patient uses a cane for ambulation. There is a notable varus thrust in his gait. The left knee has a moderate effusion. ROM is 5-90 degrees with pain.
+Imaging: X-rays from 07/15/2025 show severe tricompartmental osteoarthritis, K-L Grade 4.
+
+HISTORY OF TREATMENT / ASSESSMENT:
+The patient has end-stage osteoarthritis of the left knee that is refractory to non-surgical care. He has just completed a comprehensive 4-month course of conservative management, running from April 1, 2025, to August 1, 2025. This included a full course of physical therapy at our facility three times per week and a series of three cortisone injections, with the last injection providing no relief.
+
+PLAN:
+
+Discussed the diagnosis and treatment options. The only remaining viable option for pain relief and functional restoration is a Left Total Knee Arthroplasty.
+
+The patient agrees with the plan and wishes to proceed.
+
+We will submit a pre-authorization request to Meridian Health Group today.
+
+Patient to see his primary care physician for pre-operative clearance.
+
+Electronically Signed,
+David Chen, M.D.
+Orthopedic Surgery

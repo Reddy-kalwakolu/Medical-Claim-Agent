@@ -1,0 +1,26 @@
+Document 1: Summary Plan Description (SPD) Excerpt
+Unity Health Plans Gold PPO
+Effective Date: January 1, 2025
+Policy Document ID: UHP-GPPO-2025.v2
+
+Section 12: Pre-Authorization for Surgical Procedures
+
+12.4 Definition of Medical Necessity for Major Joint Replacement Surgery
+
+Coverage for major joint replacement surgery, including Total Knee Arthroplasty (TKA) and Total Hip Arthroplasty (THA), requires pre-authorization and is contingent upon meeting the plan's criteria for medical necessity. "Medically Necessary" care is defined as services that a prudent physician would provide to a patient for the purpose of preventing, diagnosing, or treating an illness, injury, or disease in a manner that is: (a) in accordance with generally accepted standards of medical practice; (b) clinically appropriate in terms of type, frequency, extent, site, and duration; and (c) not primarily for the convenience of the member or the member's provider.
+
+For a Total Knee Arthroplasty to be considered medically necessary, all of the following criteria must be documented in the member's medical record:
+
+Radiographic Evidence: The member must have radiological imaging (such as X-ray or MRI) showing advanced degenerative joint disease. This is typically characterized by evidence of joint space narrowing, osteophyte formation, and/or subchondral sclerosis (e.g., Kellgren-Lawrence Grade 3 or 4).
+
+Pain and Functional Limitation: The member must experience significant, persistent pain and/or functional disability that interferes with activities of daily living (e.g., ambulation, climbing stairs, sleeping). The pain and limitation should be refractory to less invasive therapies.
+
+Failure of Conservative Management: The member must have completed a documented trial of conservative, non-operative management for a period of at least three (3) months. This trial must include, but is not limited to, a combination of the following treatments:
+
+A structured course of physical therapy designed to improve strength and range of motion.
+
+Use of anti-inflammatory medications (e.g., NSAIDs), unless medically contraindicated.
+
+Therapeutic intra-articular corticosteroid injections.
+
+Failure to meet any of these criteria will result in the denial of the requested procedure as not medically necessary.

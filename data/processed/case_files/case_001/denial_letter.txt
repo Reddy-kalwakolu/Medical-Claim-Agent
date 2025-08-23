@@ -1,0 +1,47 @@
+Document 3: Denial of Benefits Letter
+Unity Health Plans
+123 Healthway Drive
+Dallas, TX 75201
+
+Date: September 5, 2025
+
+Member: John Smith
+Member ID: UHP987654321
+Claim Number: UHP-58TKA-9901B
+
+RE: Denial of Benefits for Pre-Authorization Request
+
+Dear John Smith,
+
+This letter is to inform you that Unity Health Plans has denied the pre-authorization request submitted by Dr. Elizabeth Miller on August 16, 2025, for the following service:
+
+Service Requested: Total Knee Arthroplasty, Right Knee (CPT Code 27447)
+
+Decision: Denied
+
+Reason for Denial: Failure to Meet Medical Necessity Criteria
+
+This decision was made after a careful review of the medical records submitted by your provider. A Total Knee Arthroplasty is considered a major surgery that is only approved when specific medical necessity criteria are met.
+
+Justification for Decision:
+Our clinical review team has determined that the requested procedure is not medically necessary at this time. Our review of the submitted records indicates that the patient has not completed the required 3-month trial of conservative, non-operative management as required by your plan's policy for this procedure (Unity Health Plans Gold PPO, Section 12.4). This trial must include physical therapy and therapeutic injections before surgery can be considered.
+
+What You Can Do Next:
+You or your provider may wish to discuss alternative treatment options. If you believe this decision was made in error, you have the right to appeal.
+
+Your Right to Appeal
+You have the right to appeal this decision. Your appeal must be submitted to us in writing within 180 calendar days from the date of this letter. To file an appeal, please send a written request along with any additional medical records or information that you believe would support your case to:
+
+Unity Health Plans
+Attn: Member Appeals Department
+P.O. Box 500
+Dallas, TX 75221
+
+For questions about the appeal process, please call Member Services at 1-800-555-1234.
+
+Sincerely,
+
+Dr. Robert Davis
+Medical Director
+Unity Health Plans
+

@@ -1,0 +1,48 @@
+Document Title: Clinical Practice Guideline: Surgical Management of Osteoarthritis of the Knee
+Published By: American Academy of Orthopaedic Surgeons (AAOS)
+Publication Date: August 20, 2025
+Document ID: AAOS-OST-KNEE-2025-01
+
+Abstract
+This clinical practice guideline provides evidence-based recommendations for the surgical management of osteoarthritis (OA) of the knee. It is intended for use by orthopaedic surgeons and other healthcare providers involved in the care of patients with this condition. The guideline synthesizes the best available scientific evidence to assist in clinical decision-making. The key recommendation establishes that Total Knee Arthroplasty (TKA) is the definitive surgical treatment for patients with end-stage knee OA who have failed an appropriate and comprehensive course of non-operative management and who meet specific clinical and radiographic criteria.
+
+Methodology
+The recommendations contained within this document were developed by a multidisciplinary workgroup commissioned by the American Academy of Orthopaedic Surgeons. The process involved a rigorous and systematic review of high-quality, peer-reviewed clinical literature, including randomized controlled trials, meta-analyses, and systematic reviews published through June 2025. All recommendations were graded according to the strength of the supporting evidence and formulated to provide a practical framework for patient care based on the principles of evidence-based medicine.
+
+Key Recommendations: Indications for Total Knee Arthroplasty (TKA)
+Strong Recommendation
+Recommendation: We strongly recommend Total Knee Arthroplasty (TKA) for appropriately selected patients with symptomatic, end-stage osteoarthritis of the knee.
+
+Strength of Recommendation: Strong (Based on high-quality evidence demonstrating that the benefits of TKA substantially outweigh potential harms for eligible patients).
+
+Clinical Criteria: To be considered an appropriate candidate for TKA, a patient must meet all of the following criteria:
+
+Radiographic Evidence: Radiographs of the affected knee demonstrating advanced symptomatic degenerative joint disease, typically corresponding to a Kellgren-Lawrence grade of 3 or 4.
+
+Clinical Symptoms: The patient experiences moderate-to-severe persistent knee pain that is unresponsive to other treatments. This pain should be documented as significantly limiting function and negatively impacting quality of life, including interference with activities of daily living (ADLs) such as walking, climbing stairs, and sleeping.
+
+Failure of Non-Operative Management: There must be documented failure to achieve adequate symptom relief following a comprehensive trial of non-operative management lasting a minimum of 3 to 6 months.
+
+Required Non-Operative Modalities: The documented trial of failed non-operative management must include a combination of at least three of the following modalities (unless contraindicated for the patient):
+
+Anti-inflammatory medications (e.g., NSAIDs).
+
+Structured physical therapy with a focus on quadriceps strengthening, neuromuscular education, and range of motion exercises.
+
+Intra-articular corticosteroid injections.
+
+Lifestyle modifications, including activity modification and weight loss for patients with a Body Mass Index (BMI) > 25 kg/m².
+
+Contraindications
+While TKA is a highly successful procedure, it is not appropriate for all patients. Key contraindications include, but are not limited to:
+
+Active infection of the knee joint or a remote, ongoing infection that could seed the prosthesis.
+
+Severe, unmanaged medical comorbidities that would make the patient unable to safely tolerate anesthesia and major surgery.
+
+Significant extensor mechanism dysfunction (e.g., quadriceps rupture or non-function).
+
+Severe peripheral vascular disease that could compromise wound healing and increase the risk of limb-threatening complications.
+
+Disclaimer
+This clinical practice guideline is intended to assist in clinical decision-making and is not a substitute for a physician's professional judgment. The ultimate determination regarding the propriety of any specific procedure or treatment must be made by the clinician in light of the individual circumstances presented by the patient, available diagnostic data, and treatment options. Adherence to this guideline is voluntary and does not guarantee a specific patient outcome.
