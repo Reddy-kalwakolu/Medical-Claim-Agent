@@ -1,4 +1,24 @@
-/* in frontend/src/index.css */
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* src/index.css */
+
+@import "tailwindcss";
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translateY(-60vh) translateX(calc(var(--x-drift) * 1px))
+      rotate(180deg);
+  }
+  100% {
+    transform: translateY(-120vh) translateX(calc(var(--x-drift) * 2px))
+      rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.animate-floatUp {
+  animation: floatUp 30s infinite ease-in-out;
+  transform-origin: center center;
+}
