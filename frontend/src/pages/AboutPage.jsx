@@ -1,3 +1,4 @@
+// File: frontend/src/pages/AboutPage.jsx (c:/Users/Kcpre/OneDrive/Desktop/Erisa_Agent/frontend/src/pages/AboutPage.jsx)
 import React from 'react';
 
 const glassCardStyle = "bg-white/30 backdrop-blur-xl border border-white/40 shadow-lg rounded-3xl";

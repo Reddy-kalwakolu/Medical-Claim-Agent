@@ -1,3 +1,4 @@
+// File: frontend/eslint.config.js (c:/Users/Kcpre/OneDrive/Desktop/Erisa_Agent/frontend/eslint.config.js)
 import js from '@eslint/js'
 import globals from 'globals'
 import reactHooks from 'eslint-plugin-react-hooks'

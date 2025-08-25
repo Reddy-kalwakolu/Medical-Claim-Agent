@@ -1,3 +1,4 @@
+// File: frontend/src/components/BubbleBackground.jsx (c:/Users/Kcpre/OneDrive/Desktop/Erisa_Agent/frontend/src/components/BubbleBackground.jsx)
 import React, { useEffect } from 'react';
 
 const BubbleBackground = () => {

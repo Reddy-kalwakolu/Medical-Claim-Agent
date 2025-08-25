@@ -1,6 +1,9 @@
 # in erisa_project/celery.py
 import os
 from celery import Celery
+import eventlet
+eventlet.monkey_patch()
+
 
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'erisa_project.settings')
 

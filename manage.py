@@ -1,8 +1,12 @@
+# File: manage.py (c:/Users/Kcpre/OneDrive/Desktop/Erisa_Agent/manage.py)
 #!/usr/bin/env python
 """Django's command-line utility for administrative tasks."""
 import os
 import sys
-
+# --- THE FIX: Apply eventlet monkey patch at the very top ---
+import eventlet
+eventlet.monkey_patch()
+# --- END FIX ---
 
 def main():
     """Run administrative tasks."""

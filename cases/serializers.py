@@ -1,5 +1,3 @@
-# in cases/serializers.py
-
 from rest_framework import serializers
 from .models import Case, Document, AnalysisResult
 
@@ -11,18 +9,18 @@ class DocumentSerializer(serializers.ModelSerializer):
 class AnalysisResultSerializer(serializers.ModelSerializer):
     class Meta:
         model = AnalysisResult
-        fields = ['id', 'appeal_strength', 'core_argument', 'final_letter', 'created_at']
+        fields = ['id', 'appeal_strength', 'core_argument', 'final_letter', 'created_at', 'error_message']
 
 class CaseSerializer(serializers.ModelSerializer):
-    # These lines create nested representations for related objects,
-    # so a single API call for a Case will also include its documents and analysis.
     documents = DocumentSerializer(many=True, read_only=True)
     analysis_result = AnalysisResultSerializer(read_only=True)
+    owner = serializers.ReadOnlyField(source='owner.username')
 
     class Meta:
         model = Case
         fields = [
             'id', 
+            'owner',
             'patient_name', 
             'claim_id', 
             'status', 
@@ -31,3 +29,4 @@ class CaseSerializer(serializers.ModelSerializer):
             'documents', 
             'analysis_result'
         ]
+        read_only_fields = ['patient_name', 'claim_id', 'status', 'owner']

@@ -1,8 +1,24 @@
+# requirements.txt
+Django
+djangorestframework
+celery
+redis
+python-decouple
+djangorestframework-simplejwt
+eventlet # For Windows development
+gunicorn # For Linux production server
+psycopg2-binary # For PostgreSQL database
+dj-database-url # For parsing DATABASE_URL
+whitenoise # For serving static files
+
+# AI & Agent Dependencies
 langgraph
 langchain
 langchain-community
+langchain-huggingface
+langchain-chroma
+chromadb
 ollama
-faiss-cpu
+openai
 sentence-transformers
-pdfplumber
-notebook
+neo4j

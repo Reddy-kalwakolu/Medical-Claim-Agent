@@ -1,3 +1,4 @@
+// File: frontend/src/components/Footer.jsx (c:/Users/Kcpre/OneDrive/Desktop/Erisa_Agent/frontend/src/components/Footer.jsx)
 import React from 'react';
 
 const Footer = () => (
