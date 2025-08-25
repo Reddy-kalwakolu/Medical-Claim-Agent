@@ -1,3 +1,4 @@
 # File: .gitignore (c:/Users/Kcpre/OneDrive/Desktop/Erisa_Agent/.gitignore)
 __pycache__/
 *.pyc
+.env
