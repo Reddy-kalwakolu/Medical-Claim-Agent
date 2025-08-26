@@ -1,26 +1,27 @@
 services:
-  # 1. A PostgreSQL Database (using the service syntax to specify a free plan)
+  # WARNING: Free tier PostgreSQL databases expire and are deleted after a short period.
   - type: pserv
     name: erisa-postgres
     plan: free
     postgres:
       version: "15"
 
-  # 2. A Redis instance for Celery
+  # WARNING: Free tier Redis has ephemeral storage. All data is lost on restart.
   - type: pserv
     name: erisa-redis
     plan: free
     redis:
       version: "7"
 
-  # 3. The Django Web Server
+  # The Django Web Server and Celery Worker are now combined into one service.
   - type: web
     name: erisa-agent-backend
     runtime: python
-    buildCommand: |
-      pip install -r requirements.txt
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
     preDeployCommand: "python manage.py migrate"
-    startCommand: "gunicorn erisa_project.wsgi"
+    # 'honcho' will run both the 'web' and 'worker' commands from your Procfile.
+    startCommand: "honcho start"
     envVars:
       - key: DATABASE_URL
         fromService:
@@ -43,7 +44,7 @@ services:
           property: host
       - key: CSRF_TRUSTED_ORIGINS
         fromService:
-          type: static_site
+          type: web
           name: erisa-agent-frontend
           property: url
       - key: OPENAI_API_KEY
@@ -55,30 +56,11 @@ services:
       - key: NEO4J_PASSWORD
         sync: false
 
-  # 4. The Celery Background Worker
-  - type: worker
-    name: erisa-agent-worker
-    runtime: python
-    buildCommand: "pip install -r requirements.txt"
-    startCommand: "celery -A erisa_project worker -l info"
-    envVars:
-      - fromService: erisa-postgres
-      - fromService: erisa-redis
-      - key: SECRET_KEY
-        fromService: erisa-agent-backend
-      - key: OPENAI_API_KEY
-        sync: false
-      - key: NEO4J_URI
-        sync: false
-      - key: NEO4J_USER
-        sync: false
-      - key: NEO4J_PASSWORD
-        sync: false
-
-  # 5. The React Frontend
-  - type: static_site
+  # The React Frontend
+  - type: web
     name: erisa-agent-frontend
-    runtime: node
+    runtime: static
+    plan: free
     buildCommand: "cd frontend && npm install && npm run build"
     staticPublishPath: "./frontend/dist"
     routes:
