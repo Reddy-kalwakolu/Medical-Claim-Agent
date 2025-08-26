@@ -2,7 +2,6 @@ services:
   # 1. A PostgreSQL Database
   - type: pserv
     name: erisa-postgres
-    # Use 'plan' to specify the service tier. 'free' is for the free tier.
     plan: free
     postgres:
       version: "15"
@@ -17,7 +16,6 @@ services:
   # 3. The Django Web Server
   - type: web
     name: erisa-agent-backend
-    # Use 'runtime' for services with code
     runtime: python
     buildCommand: |
       pip install -r requirements.txt
@@ -73,9 +71,8 @@ services:
         sync: false
 
   # 5. The React Frontend
-  - type: static
+  - type: static_site # <-- THE FIX IS HERE
     name: erisa-agent-frontend
-    runtime: node
     buildCommand: "cd frontend && npm install && npm run build"
     staticPublishPath: "./frontend/dist"
     routes:
