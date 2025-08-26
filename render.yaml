@@ -1,36 +1,36 @@
-services:
-  # 1. A PostgreSQL Database
-  # WARNING: Free tier PostgreSQL databases expire and are deleted 30 days after creation.
-  # This is suitable ONLY for temporary development and testing.
-  - type: pserv
-    name: erisa-postgres
-    plan: free # Specifies the free plan for this service.
-    postgres:
-      version: "15"
+databases:
+  # 1. A PostgreSQL Database. This block is the modern, correct way to define it.
+  - name: erisa-postgres
+    plan: free # Specifies the free plan
 
-  # 2. A Redis instance for Celery
-  # WARNING: Free tier Redis has ephemeral storage. All data is lost on restart.
-  # This is UNRELIABLE for a Celery message broker and may result in lost tasks.
+services:
+  # 2. A Redis instance for Celery.
   - type: pserv
     name: erisa-redis
-    plan: free # Specifies the free plan for this service.
-    redis:
-      version: "7"
+    plan: free
 
-  # 3. The Django Web Server and Celery Worker (Consolidated)
-  # The web server and worker now run in the same service to comply with free tier limitations.
+  # 3. The React Frontend (Defined before the backend)
+  - type: static_site
+    name: erisa-agent-frontend
+    buildCommand: "cd frontend && npm install && npm run build"
+    staticPublishPath: "./frontend/dist"
+    routes:
+      - type: rewrite
+        source: "/*"
+        destination: "/index.html"
+
+  # 4. The Django Web Server and Celery Worker (Consolidated)
   - type: web
     name: erisa-agent-backend
     runtime: python
-    plan: free # Specifies the free plan for this service.
-    buildCommand: "pip install -r requirements.txt"
-    preDeployCommand: "python manage.py migrate"
-    # The start command now uses 'honcho' to run both 'web' and 'worker' processes from the Procfile.
+    plan: free
+    buildCommand: |
+      pip install -r requirements.txt
+      python manage.py migrate
     startCommand: "honcho start"
     envVars:
       - key: DATABASE_URL
-        fromService:
-          type: pserv
+        fromDatabase:
           name: erisa-postgres
           property: connectionString
       - key: REDIS_URL
@@ -42,16 +42,22 @@ services:
         generateValue: true
       - key: DEBUG
         value: false
-      - key: ALLOWED_HOSTS
+      - key: PYTHON_VERSION
+        value: 3.11.4 # Specify a python version
+      - fromService: # This links the backend and frontend URLs for security
+          type: static_site
+          name: erisa-agent-frontend
+          envVarKey: CSRF_TRUSTED_ORIGINS
+          property: url
+      - fromService:
+          type: web
+          name: erisa-agent-backend
+          envVarKey: ALLOWED_HOSTS
+          property: host
+      - key: VITE_API_BASE_URL # Also set this here for use by the frontend
         fromService:
           type: web
           name: erisa-agent-backend
-          property: host
-      - key: CSRF_TRUSTED_ORIGINS
-        fromService:
-          # CORRECTED: The reference to the frontend service now uses the correct 'web' type.
-          type: web
-          name: erisa-agent-frontend
           property: url
       - key: OPENAI_API_KEY
         sync: false
@@ -61,24 +67,3 @@ services:
         sync: false
       - key: NEO4J_PASSWORD
         sync: false
-
-  # 4. The Celery Background Worker service has been REMOVED.
-  # Its process is now managed by 'honcho' within the 'erisa-agent-backend' web service.
-
-  # 5. The React Frontend
-  - type: web # CORRECTED: The service type for all public-facing sites is 'web'.
-    name: erisa-agent-frontend
-    runtime: static # CORRECTED: The 'static' runtime specifies how to build and serve the site.
-    plan: free # Specifies the free plan for this service.
-    buildCommand: "cd frontend && npm install && npm run build"
-    staticPublishPath: "./frontend/dist"
-    routes:
-      - type: rewrite
-        source: "/*"
-        destination: "/index.html"
-    envVars:
-      - key: VITE_API_BASE_URL
-        fromService:
-          type: web
-          name: erisa-agent-backend
-          property: url
