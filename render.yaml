@@ -1,20 +1,24 @@
 services:
-  # 1. A PostgreSQL Database for production data
+  # 1. A PostgreSQL Database
   - type: pserv
     name: erisa-postgres
-    env: postgres
+    # Use 'plan' to specify the service tier. 'free' is for the free tier.
+    plan: free
     postgres:
       version: "15"
 
   # 2. A Redis instance for Celery
   - type: pserv
     name: erisa-redis
-    env: redis
+    plan: free
+    redis:
+      version: "7"
 
-  # 3. The Django Web Server (Gunicorn)
+  # 3. The Django Web Server
   - type: web
     name: erisa-agent-backend
-    env: python
+    # Use 'runtime' for services with code
+    runtime: python
     buildCommand: |
       pip install -r requirements.txt
       python manage.py migrate
@@ -34,13 +38,13 @@ services:
         generateValue: true
       - key: DEBUG
         value: false
-      - key: ALLOWED_HOSTS # Will be your live URL, e.g. erisa-agent-backend.onrender.com
+      - key: ALLOWED_HOSTS
         fromService:
           type: web
           name: erisa-agent-backend
           property: host
       - key: OPENAI_API_KEY
-        sync: false # Set this manually in the Render Dashboard
+        sync: false
       - key: NEO4J_URI
         sync: false
       - key: NEO4J_USER
@@ -51,7 +55,7 @@ services:
   # 4. The Celery Background Worker
   - type: worker
     name: erisa-agent-worker
-    env: python
+    runtime: python
     buildCommand: "pip install -r requirements.txt"
     startCommand: "celery -A erisa_project worker -l info"
     envVars:
@@ -68,10 +72,10 @@ services:
       - key: NEO4J_PASSWORD
         sync: false
 
-  # 5. The React Frontend (Static Site)
+  # 5. The React Frontend
   - type: static
     name: erisa-agent-frontend
-    env: node
+    runtime: node
     buildCommand: "cd frontend && npm install && npm run build"
     staticPublishPath: "./frontend/dist"
     routes:
