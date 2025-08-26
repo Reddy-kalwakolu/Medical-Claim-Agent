@@ -71,8 +71,9 @@ services:
         sync: false
 
   # 5. The React Frontend
-  - type: static_site # <-- THE FIX IS HERE
+  - type: static_site
     name: erisa-agent-frontend
+    runtime: node
     buildCommand: "cd frontend && npm install && npm run build"
     staticPublishPath: "./frontend/dist"
     routes:
