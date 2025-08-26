@@ -1,21 +1,21 @@
-# render.yaml — full stack on Render free tier
-# Frontend (Vite/React) as a static web service
-# Backend (Django) as a Python web service
-# Postgres (free) + Redis (free)
+# render.yaml — Render free-tier friendly
+# Postgres (free), Redis (free), React static site, Django backend
 
 databases:
-  # 1) Postgres (free tier)
   - name: erisa-postgres
     plan: free
 
 services:
-  # 2) Redis (free tier)
+  # 0) Managed Redis (requires IP allow list)
   - type: redis
     name: erisa-redis
     plan: free
     maxmemoryPolicy: noeviction
+    ipAllowList:
+      - source: 0.0.0.0/0
+        description: allow all (consider restricting later)
 
-  # 3) Frontend (Vite build -> static hosting)
+  # 1) Frontend (Vite/React as static site)
   - type: web
     name: erisa-agent-frontend
     env: static
@@ -27,7 +27,7 @@ services:
         source: "/*"
         destination: "/index.html"
 
-  # 4) Django backend
+  # 2) Django backend
   - type: web
     name: erisa-agent-backend
     runtime: python
@@ -36,25 +36,20 @@ services:
       pip install -r requirements.txt
       python manage.py collectstatic --noinput || true
       python manage.py migrate
-    # If you use Honcho/Procfile that launches web+celery together, keep this:
-    # startCommand: "honcho start"
-    # Otherwise, a simple gunicorn web server:
     startCommand: "gunicorn erisa_project.wsgi --bind 0.0.0.0:$PORT --workers 3"
     envVars:
-      # Database URL from managed Postgres
+      # DB & Redis from managed services
       - key: DATABASE_URL
         fromDatabase:
           name: erisa-postgres
           property: connectionString
-
-      # Redis URL from managed Redis
       - key: REDIS_URL
         fromService:
           type: redis
           name: erisa-redis
           property: connectionString
 
-      # Security & runtime
+      # Security/runtime
       - key: SECRET_KEY
         generateValue: true
       - key: DEBUG
@@ -62,26 +57,33 @@ services:
       - key: PYTHON_VERSION
         value: "3.11.4"
 
-      # Allow the frontend & backend hosts for Django CSRF/hosts
-      - fromService:
-          type: web
-          name: erisa-agent-frontend
-          envVarKey: CSRF_TRUSTED_ORIGINS
-          property: url
+      # Hosts (use allowed properties only; no "url")
+      # ALLOWED_HOSTS: backend host
       - fromService:
           type: web
           name: erisa-agent-backend
           envVarKey: ALLOWED_HOSTS
           property: host
-
-      # Frontend needs to know API base URL at runtime (if you read from env)
-      - key: VITE_API_BASE_URL
-        fromService:
+      # FRONTEND_HOST and BACKEND_HOST for constructing CSRF/URLs in code
+      - fromService:
+          type: web
+          name: erisa-agent-frontend
+          envVarKey: FRONTEND_HOST
+          property: host
+      - fromService:
           type: web
           name: erisa-agent-backend
-          property: url
+          envVarKey: BACKEND_HOST
+          property: host
 
-      # Your own secrets (set in Render dashboard)
+      # Expose backend host to the Vite app (frontend code will build the https:// URL)
+      - fromService:
+          type: web
+          name: erisa-agent-backend
+          envVarKey: VITE_BACKEND_HOST
+          property: host
+
+      # Your secrets (set in dashboard)
       - key: OPENAI_API_KEY
         sync: false
       - key: NEO4J_URI
