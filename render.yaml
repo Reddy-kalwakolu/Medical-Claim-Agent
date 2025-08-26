@@ -1,31 +1,27 @@
-services:
-  # WARNING: Free tier PostgreSQL databases expire and are deleted after a short period.
-  - type: pserv
-    name: erisa-postgres
+databases:
+  # 1. A PostgreSQL Database defined in its own top-level block
+  - name: erisa-postgres
     plan: free
-    postgres:
-      version: "15"
+    postgresMajorVersion: 15
 
-  # WARNING: Free tier Redis has ephemeral storage. All data is lost on restart.
+services:
+  # 2. A Redis instance for Celery
   - type: pserv
     name: erisa-redis
     plan: free
-    redis:
-      version: "7"
+    # The 'redis' key is not needed in the new syntax for pserv
 
-  # The Django Web Server and Celery Worker are now combined into one service.
+  # 3. The Django Web Server
   - type: web
     name: erisa-agent-backend
     runtime: python
     plan: free
     buildCommand: "pip install -r requirements.txt"
     preDeployCommand: "python manage.py migrate"
-    # 'honcho' will run both the 'web' and 'worker' commands from your Procfile.
     startCommand: "honcho start"
     envVars:
       - key: DATABASE_URL
-        fromService:
-          type: pserv
+        fromDatabase: # Use 'fromDatabase' for the new databases block
           name: erisa-postgres
           property: connectionString
       - key: REDIS_URL
@@ -43,10 +39,7 @@ services:
           name: erisa-agent-backend
           property: host
       - key: CSRF_TRUSTED_ORIGINS
-        fromService:
-          type: web
-          name: erisa-agent-frontend
-          property: url
+        value: "https://erisa-agent-frontend.onrender.com"
       - key: OPENAI_API_KEY
         sync: false
       - key: NEO4J_URI
@@ -56,7 +49,7 @@ services:
       - key: NEO4J_PASSWORD
         sync: false
 
-  # The React Frontend
+  # 4. The React Frontend
   - type: web
     name: erisa-agent-frontend
     runtime: static
