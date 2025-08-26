@@ -1,7 +1,7 @@
 databases:
-  # 1. A PostgreSQL Database. This block is the modern, correct way to define it.
+  # 1. A PostgreSQL Database. This is the correct way to define a free database.
   - name: erisa-postgres
-    plan: free # Specifies the free plan
+    plan: free
 
 services:
   # 2. A Redis instance for Celery.
@@ -9,17 +9,7 @@ services:
     name: erisa-redis
     plan: free
 
-  # 3. The React Frontend (Defined before the backend)
-  - type: static_site
-    name: erisa-agent-frontend
-    buildCommand: "cd frontend && npm install && npm run build"
-    staticPublishPath: "./frontend/dist"
-    routes:
-      - type: rewrite
-        source: "/*"
-        destination: "/index.html"
-
-  # 4. The Django Web Server and Celery Worker (Consolidated)
+  # 3. The Django Web Server and Celery Worker (Consolidated)
   - type: web
     name: erisa-agent-backend
     runtime: python
@@ -42,23 +32,12 @@ services:
         generateValue: true
       - key: DEBUG
         value: false
-      - key: PYTHON_VERSION
-        value: 3.11.4 # Specify a python version
-      - fromService: # This links the backend and frontend URLs for security
-          type: static_site
-          name: erisa-agent-frontend
-          envVarKey: CSRF_TRUSTED_ORIGINS
-          property: url
-      - fromService:
-          type: web
-          name: erisa-agent-backend
-          envVarKey: ALLOWED_HOSTS
-          property: host
-      - key: VITE_API_BASE_URL # Also set this here for use by the frontend
-        fromService:
-          type: web
-          name: erisa-agent-backend
-          property: url
+      - key: PYTHON_VERSION # Specifying a version is good practice
+        value: 3.11.4
+      # Hardcoding the frontend URL is the most reliable way to set CSRF
+      - key: CSRF_TRUSTED_ORIGINS
+        value: https://erisa-agent-frontend.onrender.com
+      # OPENAI and NEO4J keys are set manually in the dashboard
       - key: OPENAI_API_KEY
         sync: false
       - key: NEO4J_URI
@@ -67,3 +46,21 @@ services:
         sync: false
       - key: NEO4J_PASSWORD
         sync: false
+
+  # 4. The React Frontend
+  - type: web
+    name: erisa-agent-frontend
+    runtime: static
+    plan: free
+    buildCommand: "cd frontend && npm install && npm run build"
+    staticPublishPath: "./frontend/dist"
+    routes:
+      - type: rewrite
+        source: "/*"
+        destination: "/index.html"
+    envVars:
+      - key: VITE_API_BASE_URL
+        fromService:
+          type: web
+          name: erisa-agent-backend
+          property: url
