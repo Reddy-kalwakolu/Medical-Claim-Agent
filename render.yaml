@@ -1,46 +1,40 @@
-services:
-  # 1. A PostgreSQL Database
-  - type: pserv
-    name: erisa-postgres
-    plan: free
-    postgres:
-      version: "15"
+# render.yaml
+databases:
+  - name: erisa-postgres
+    postgresMajorVersion: "15" # or omit to use Render's default
 
-  # 2. A Redis instance for Celery
-  - type: pserv
+services:
+  # Redis-compatible datastore
+  - type: keyvalue
     name: erisa-redis
     plan: free
-    redis:
-      version: "7"
+    ipAllowList: [] # internal connections only
 
-  # 3. The Django Web Server
+  # Django web service
   - type: web
     name: erisa-agent-backend
     runtime: python
-    buildCommand: |
-      pip install -r requirements.txt
-      python manage.py migrate
-    startCommand: "gunicorn erisa_project.wsgi"
+    buildCommand: pip install -r requirements.txt
+    preDeployCommand: python manage.py migrate
+    startCommand: gunicorn erisa_project.wsgi
     envVars:
       - key: DATABASE_URL
-        fromService:
-          type: pserv
+        fromDatabase:
           name: erisa-postgres
           property: connectionString
       - key: REDIS_URL
         fromService:
-          type: pserv
+          type: keyvalue
           name: erisa-redis
           property: connectionString
       - key: SECRET_KEY
         generateValue: true
       - key: DEBUG
-        value: false
+        value: "false"
       - key: ALLOWED_HOSTS
-        fromService:
-          type: web
-          name: erisa-agent-backend
-          property: host
+        value: ".onrender.com"
+      - key: CSRF_TRUSTED_ORIGINS
+        value: "https://*.onrender.com"
       - key: OPENAI_API_KEY
         sync: false
       - key: NEO4J_URI
@@ -50,17 +44,27 @@ services:
       - key: NEO4J_PASSWORD
         sync: false
 
-  # 4. The Celery Background Worker
+  # Celery worker
   - type: worker
     name: erisa-agent-worker
     runtime: python
-    buildCommand: "pip install -r requirements.txt"
-    startCommand: "celery -A erisa_project worker -l info"
+    buildCommand: pip install -r requirements.txt
+    startCommand: celery -A erisa_project worker -l info
     envVars:
-      - fromService: erisa-postgres
-      - fromService: erisa-redis
+      - key: DATABASE_URL
+        fromDatabase:
+          name: erisa-postgres
+          property: connectionString
+      - key: REDIS_URL
+        fromService:
+          type: keyvalue
+          name: erisa-redis
+          property: connectionString
       - key: SECRET_KEY
-        fromService: erisa-agent-backend
+        fromService:
+          type: web
+          name: erisa-agent-backend
+          envVarKey: SECRET_KEY
       - key: OPENAI_API_KEY
         sync: false
       - key: NEO4J_URI
@@ -70,19 +74,17 @@ services:
       - key: NEO4J_PASSWORD
         sync: false
 
-  # 5. The React Frontend
-  - type: static_site
+  # React frontend as a static site
+  - type: web
     name: erisa-agent-frontend
-    runtime: node
-    buildCommand: "cd frontend && npm install && npm run build"
-    staticPublishPath: "./frontend/dist"
+    runtime: static
+    buildCommand: cd frontend && npm install && npm run build
+    staticPublishPath: ./frontend/dist
     routes:
       - type: rewrite
         source: "/*"
         destination: "/index.html"
     envVars:
+      # enter the public URL of the backend at creation time
       - key: VITE_API_BASE_URL
-        fromService:
-          type: web
-          name: erisa-agent-backend
-          property: url
+        sync: false
