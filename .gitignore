@@ -1,4 +1,17 @@
-# File: .gitignore (c:/Users/Kcpre/OneDrive/Desktop/Erisa_Agent/.gitignore)
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+
+# Secrets: copy .env.example to .env and fill it in locally
 .env
+.env.*
+!.env.example
+
+# Local Django database (holds user accounts and uploaded case documents)
+/db.sqlite3
+
+# Frontend build output
+node_modules/
+dist/
