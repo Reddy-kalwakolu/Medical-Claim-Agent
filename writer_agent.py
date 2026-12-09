@@ -10,7 +10,7 @@ EMBEDDING_MODEL_NAME = "all-MiniLM-L6-v2"
 
 NEO4J_URI = "bolt://localhost:7687"
 NEO4J_USER = "neo4j"
-NEO4J_PASSWORD = "12345678" # Change this to your password
+NEO4J_PASSWORD = os.getenv("NEO4J_PASSWORD")  # set in .env
 
 # --- Knowledge Base Connectors ---
 
